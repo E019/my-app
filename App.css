@@ -1,0 +1,47 @@
+.h2-bb {
+    color: rgb(43, 43, 155);
+}
+
+.list-3b {
+    color: rgb(10, 23, 39);
+}
+
+.btn-orange {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-orange:hover {
+    background-color: darkorange;
+}
+
+.footer {
+    background-color: #002147;
+    /* Dark Navy Blue */
+    color: #dcdcdc;
+    font-size: 14px;
+}
+
+.footer-link {
+    color: #dcdcdc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #ff6600;
+    /* Orange hover */
+}
+
+.footer h6 {
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.container mt-3 {
+    width: 50%;
+    height: 50%;
+}
